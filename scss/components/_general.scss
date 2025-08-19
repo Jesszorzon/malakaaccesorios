@@ -1,0 +1,34 @@
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .malaka-logo {
+    width: 100px;
+  }
+}
+
+/* LOGO */
+.malaka-logo {
+  width: 120px;
+  height: auto;
+}
+
+/* PRODUCTO IMG */
+.producto-img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* INSTAGRAM LINK */
+.instagram-link a {
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  color: #d72638;
+  margin-top: 1rem;
+  text-decoration: none;
+}
+
+.instagram-link a:hover {
+  text-decoration: underline;
+}

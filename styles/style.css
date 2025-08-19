@@ -1,0 +1,112 @@
+@charset "UTF-8";
+/* style.scss */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*font-family: "Nunito", sans-serif;*/
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: #fff9f9;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background-color: #d72638;
+  color: white;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Logo a la izquierda, menú a la derecha */
+}
+
+/* LOGO */
+.malaka-logo {
+  height: 60px; /* Ajusta el tamaño según lo necesites */
+  width: auto;
+}
+
+/* LISTA NAV */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem; /* espacio entre links */
+}
+
+/* ITEMS */
+.nav-li {
+  display: inline-block;
+}
+
+/* LINKS */
+.malaka-nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.malaka-nav-link:hover,
+.malaka-nav-link.active {
+  color: white;
+}
+
+.footer {
+  background-color: #d72638;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .malaka-logo {
+    width: 100px;
+  }
+}
+/* LOGO */
+.malaka-logo {
+  width: 120px;
+  height: auto;
+}
+
+/* PRODUCTO IMG */
+.producto-img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* INSTAGRAM LINK */
+.instagram-link a {
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  color: #d72638;
+  margin-top: 1rem;
+  text-decoration: none;
+}
+
+.instagram-link a:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=style.css.map */
